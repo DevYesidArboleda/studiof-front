@@ -1,0 +1,117 @@
+{
+    "vtex.menu@2.x:menu#about": {
+        "props": {
+            "orientation": "vertical"
+        },
+        "children": [
+            "rich-text#about-menu-titulo",
+            "menu-item#about",
+            "menu-item#marcas",
+            "menu-item#whatsapp",
+            "menu-item#preguntas",
+            "menu-item#pqrs"
+        ]
+    },
+    "vtex.menu@2.x:menu#about-mobile": {
+        "props": {
+            "orientation": "vertical"
+        },
+        "children": [
+            "rich-text#about-menu-titulo",
+            "menu-item#about",
+            "menu-item#marcas",
+            "menu-item#whatsapp",
+            "menu-item#preguntas",
+            "menu-item#pqrs"
+        ]
+    },
+    "menu-item#about": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-nosotros",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/Nosotros",
+                "noFollow": false,
+                "tagTitle": "Nosotros",
+                "text": "Nosotros"
+            }
+        }
+    },
+    "menu-item#marcas": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-marcas",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/",
+                "noFollow": false,
+                "tagTitle": "Nuestras marcas",
+                "text": "Nuestras marcas"
+            }
+        }
+    },
+    "menu-item#whatsapp": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-whatsapp",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/whatsapp",
+                "noFollow": false,
+                "tagTitle": "Recibe asesoría por WhatsApp",
+                "text": "Recibe asesoría por WhatsApp"
+            }
+        }
+    },
+    "menu-item#preguntas": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-nuestras-tiendas",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/Preguntas-frecuentes",
+                "noFollow": false,
+                "tagTitle": "Preguntas frecuentes",
+                "text": "Preguntas frecuentes"
+            }
+        }
+    },
+    "menu-item#pqrs": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-PQRS",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/PQRS",
+                "noFollow": false,
+                "tagTitle": "PQRS",
+                "text": "PQRS"
+            }
+        }
+    },
+
+    "rich-text#about-menu-titulo": {
+        "props": {
+            "text": "ACERCA DE NOSOTROS",
+            "blockClass": "about-menu-titulo",
+            "textAlignment": "LEFT",
+            "textPosition": "LEFT"
+        }
+    }
+}

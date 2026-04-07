@@ -1,0 +1,54 @@
+{
+    "flex-layout.row#Footer-copyright": {
+      "children": ["flex-layout.row#Footer-copyright-CT"],
+      "props": {
+        "blockClass": "Footer-copyright",
+        "fullwidth": false,
+        "preventHorizontalStretch": true,
+        "preventVerticalStretch": true,
+        "preserveLayoutOnMobile": true,
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
+        "paddingTop": 0,
+        "paddingBottom": 0
+      }
+    },
+    "flex-layout.row#Footer-copyright-CT": {
+      "children": [
+        "rich-text#TextoDerechos",
+        "image#Industriaycomercio"
+      ],
+      "props": {
+        "blockClass": "Footer-copyright-CT",
+        "fullwidth": true,
+        "preventHorizontalStretch": true,
+        "preventVerticalStretch": false,
+        "preserveLayoutOnMobile": true,
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
+        "paddingTop": 4,
+        "paddingBottom": 4
+      }
+    },
+    "rich-text#TextoDerechos": {
+      "props": {
+        "text": "Copyright © 2024 AUTOCOLOMBIANA - Todos los derechos reservados \n Razón social: Autocolombiana SAS - Nit: 900969185-8 - Cr 45 # 197-35 Megaoutlet Bodega 4",
+        "blockClass": ["CopyrigthText"],
+        "textAlignment": "LEFT",
+        "textPosition": "LEFT"
+      }
+    },
+    "image#Industriaycomercio": {
+      "props": {
+        "src": "/arquivos/industria.png",
+        "alt": "Industria y comercio",
+        "width": "171px",
+        "blockClass": "XtrategiK",
+        "link": {
+          "url": "",
+          "openNewTab": true,
+          "title": "Industria y comercio"
+        }
+      }
+    }
+  }

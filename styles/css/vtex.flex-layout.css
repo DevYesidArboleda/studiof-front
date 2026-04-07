@@ -1,0 +1,14 @@
+
+
+.flexRowContent--containerPhotos{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.flexRowContent--containerPhotos .stretchChildrenWidth   {
+    width: 100% !important;
+}
+
+
+

@@ -1,0 +1,82 @@
+{
+    "footer-layout.desktop": { 
+        "children": [
+          "flex-layout.row#footerContainer",
+          "flex-layout.row#Footer-copyright"
+        ]
+    },
+    "flex-layout.row#footerContainer": {
+      "children": [
+        "flex-layout.col#first-column",
+        "flex-layout.col#second-column",
+        "flex-layout.col#third-column"
+      ],
+      "props": {
+        "blockClass": ["footerContainer"],
+        "fullwidth": false,
+        "preventHorizontalStretch": false,
+        "preventVerticalStretch": true,
+        "preserveLayoutOnMobile": true,
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
+        "paddingTop": 0,
+        "paddingBottom": 0
+      }
+    },
+
+    //PRIMERA COLUMNA
+
+    "flex-layout.col#first-column": {
+      "children": [
+        "flex-layout.row#redesContainer",
+        "vtex.menu@2.x:menu#contacto"
+      ],
+      "props": {
+        "blockClass": "column-footer",
+        "fullwidth": false,
+        "preventHorizontalStretch": true,
+        "preventVerticalStretch": false,
+        "preserveLayoutOnMobile": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "top",
+        "paddingTop": 0,
+        "paddingBottom": 0
+      }
+    },
+     //segunda COLUMNA
+
+     "flex-layout.col#second-column": {
+      "children": [
+        "vtex.menu@2.x:menu#about"
+      ],
+      "props": {
+        "blockClass": "column-footer",
+        "fullwidth": false,
+        "preventHorizontalStretch": true,
+        "preventVerticalStretch": false,
+        "preserveLayoutOnMobile": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "top",
+        "paddingTop": 0,
+        "paddingBottom": 0
+      }
+    },
+    //Tercera COLUMNA
+
+    "flex-layout.col#third-column": {
+     "children": [
+       "vtex.menu@2.x:menu#enlaces"
+     ],
+     "props": {
+       "blockClass": "column-footer",
+       "fullwidth": false,
+       "preventHorizontalStretch": true,
+       "preventVerticalStretch": false,
+       "preserveLayoutOnMobile": true,
+       "horizontalAlign": "left",
+       "verticalAlign": "top",
+       "paddingTop": 0,
+       "paddingBottom": 0
+     }
+   }
+}

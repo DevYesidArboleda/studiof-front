@@ -1,0 +1,45 @@
+{
+    "vtex.menu@2.x:menu#contacto": {
+        "props": {
+            "orientation": "vertical"
+        },
+        "children": [
+            "rich-text#contactos-menu-titulo",
+            "menu-item#contacto-escríbenos"
+        ]
+    },
+    "vtex.menu@2.x:menu#contacto-mobile": {
+        "props": {
+            "orientation": "vertical"
+        },
+        "children": [
+            "rich-text#contactos-menu-titulo",
+            "menu-item#contacto-escríbenos"
+        ]
+    },
+    "menu-item#contacto-escríbenos": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-telefono-contacto",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "",
+                "noFollow": false,
+                "tagTitle": "info@autocolombiana.com.co",
+                "text": "info@autocolombiana.com.co"
+            }
+        }
+    },    
+
+    "rich-text#contactos-menu-titulo": {
+        "props": {
+            "text": "CONTÁCTANOS",
+            "blockClass": "contactos-menu-titulo",
+            "textAlignment": "LEFT",
+            "textPosition": "LEFT"
+        }
+    }
+}

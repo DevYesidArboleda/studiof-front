@@ -1,0 +1,35 @@
+{
+  "store.custom#fall": {
+    "title": "fall",
+    "blocks": [
+      "responsive-layout.desktop#fall-desktop",
+      "responsive-layout.mobile#fall-mobile"
+    ]
+  },
+  "responsive-layout.desktop#fall-desktop": {
+    "title": "Desktop",
+    "children": [
+        "image-react",
+        "flex-layout.row#tooltips",
+        "shelf-react",
+        "flex-layout.row#moments",
+        "flex-layout.row#session-photos"
+    ]
+  },
+  "responsive-layout.mobile#fall-mobile": {
+    "title": "Mobile",
+    "children": [
+      "image-react",
+      "flex-layout.row#tooltips",
+      "shelf-react",
+      "flex-layout.row#moments",
+      "flex-layout.row#session-photos"
+    ]
+  },
+  "rich-text#shelf-title": {
+    "props": {
+      "text": "## test de prueba",
+      "blockClass": "shelfTitle"
+    }
+  }
+}

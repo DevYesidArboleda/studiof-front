@@ -1,0 +1,34 @@
+{
+    "flex-layout.row#tooltips": {
+    "title": "tooltips",
+    "props": {
+      "blockClass": "home-tooltips",
+      "fullWidth": true,
+      "preserveLayoutOnMobile": true
+    },
+    "children": ["flex-layout.col#tooltips"]
+  },
+  "flex-layout.col#tooltips": {
+    "title": "Columna tooltips",
+    "children": [
+      "flex-layout.row#tooltips-title",
+      "tooltip-react"
+    ]
+  },
+  "flex-layout.row#tooltips-title": {
+    "title": "titulo tooltips",
+    "props": {
+      "blockClass": "tooltips-title",
+      "fullWidth": true,
+      "preserveLayoutOnMobile": true
+    },
+    "children": ["rich-text#tooltips-title"]
+  },
+  "rich-text#tooltips-title": {
+    "title": "NEW ARRIVALS",
+    "props": {
+      "blockClass": ["home-title-black", "home-moments-title"],
+      "text": "## NEW ARRIVALS "
+    }
+  }
+}

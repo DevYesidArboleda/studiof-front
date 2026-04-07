@@ -1,0 +1,119 @@
+
+.infoCardContainer--home-moments{
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.infoCardImageContainer--home-moments{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    max-height: 637px;
+}
+
+.infoCardTextContainer--home-moments{
+    width: 100%;
+    text-align: left;
+}
+
+.paragraph--home-moments{
+    font-family: Playfair;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+
+}
+
+.italic--home-moments{
+    font-family: Playfair;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.container--home-moments{
+    display: flex;
+    justify-content: left;
+    width: 100%;
+}
+
+.infoCardCallActionContainer--home-moments{
+    position: absolute;
+    bottom: 150px;
+}
+
+.infoCardCallActionContainer--home-moments :global(.vtex-button){
+   background: #4C2B08;
+   border-color: #4C2B08;
+   border: 0;
+}
+
+.sliderTrack--home-moments{
+    gap: 20px;
+}
+
+.sliderTrack--photos-images{
+    transform: none !important;
+    width: 100% !important;
+    display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+}
+
+.sliderTrackContainer--photos-images{
+    padding: 0 16px;
+}
+
+.slide--photos-images{
+    width: 300px !important;
+}
+
+.slide--photos-images--hidden{
+    display: none;
+}
+
+@media (max-width: 768px) {
+ .sliderTrack--photos-images{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .slide--photos-images{
+    width: 192px !important;
+}
+}
+
+@media (max-width: 390px) {
+
+  .slide--photos-images{
+    width: 165px !important;
+}
+}
+
+.sliderLayoutContainer--photosCard-images{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.sliderTrack--photosCard-images{
+    transform: none !important;
+    width: 100% !important;
+    gap: 5px;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.slide--photosCard-images{
+    width: 39px !important;
+}
+
+.slide--photosCard-images--hidden{
+    display: none;
+}

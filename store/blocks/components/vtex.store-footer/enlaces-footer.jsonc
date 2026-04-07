@@ -1,0 +1,117 @@
+{
+    "vtex.menu@2.x:menu#enlaces": {
+        "props": {
+            "orientation": "vertical"
+        },
+        "children": [
+            "rich-text#enlaces-menu-titulo",
+            "menu-item#terminos",
+            "menu-item#garantia",
+            "menu-item#privacidad",
+            "menu-item#devoluciones",
+            "menu-item#peticiones"
+        ]
+    },
+    "vtex.menu@2.x:menu#enlaces-mobile": {
+        "props": {
+            "orientation": "vertical"
+        },
+        "children": [
+            "rich-text#enlaces-menu-titulo",
+            "menu-item#terminos",
+            "menu-item#garantia",
+            "menu-item#privacidad",
+            "menu-item#devoluciones",
+            "menu-item#peticiones"
+        ]
+    },
+    "menu-item#terminos": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-terminos",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/terminos-condiciones",
+                "noFollow": false,
+                "tagTitle": "Política de garantía",
+                "text": "Política de garantía"
+            }
+        }
+    },
+    "menu-item#garantia": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-garantia",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/garantia",
+                "noFollow": false,
+                "tagTitle": "Política de garantía",
+                "text": "Política de garantía"
+            }
+        }
+    },
+    "menu-item#privacidad": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-privacidad",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/privacidad",
+                "noFollow": false,
+                "tagTitle": "Política de privacidad",
+                "text": "Política de privacidad"
+            }
+        }
+    },
+    "menu-item#devoluciones": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-devoluciones",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/devoluciones",
+                "noFollow": false,
+                "tagTitle": "Política de cambios y/o devoluciones",
+                "text": "Política de cambios y/o devoluciones"
+            }
+        }
+    },
+    "menu-item#peticiones": {
+        "props": {
+            "blockClass": "LinkFooter",
+            "id": "menu-item-peticiones",
+            "type": "custom",
+            "iconId": null,
+            "highlight": false,
+            "itemProps": {
+                "type": "internal",
+                "href": "/peticiones",
+                "noFollow": false,
+                "tagTitle": "Peticiones, quejas y reclamos",
+                "text": "Peticiones, quejas y reclamos"
+            }
+        }
+    },
+
+    "rich-text#enlaces-menu-titulo": {
+        "props": {
+            "text": "ENLACES RÁPIDOS",
+            "blockClass": "enlaces-menu-titulo",
+            "textAlignment": "LEFT",
+            "textPosition": "LEFT"
+        }
+    }
+}

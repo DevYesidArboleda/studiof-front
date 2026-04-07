@@ -1,0 +1,173 @@
+{
+  "flex-layout.row#session-photos": {
+    "title": "session-photos",
+    "props": {
+      "blockClass": "redesBrand",
+      "fullWidth": true,
+      "preserveLayoutOnMobile": true
+    },
+    "children": ["flex-layout.col#session-photos"]
+  },
+  "flex-layout.col#session-photos": {
+    "title": "session-photos",
+    "children": [
+      "flex-layout.row#containersession-photos",
+      "list-context.image-list#Photos-Sessions-images"
+    ]
+  },
+  "flex-layout.row#containersession-photos": {
+    "title": "session-photos",
+    "props": {
+      "blockClass": "containerPhotos",
+      "fullWidth": true,
+      "preserveLayoutOnMobile": true
+    },
+    "children": [
+      "rich-text#vitrinas-titleSession",
+      "list-context.image-list#Photos-Sessions"
+     ]
+  },
+  "rich-text#vitrinas-titleSession": {
+    "title": "titleSession",
+    "props": {
+      "text": "SESSION PHOTOS",
+      "blockClass": "slider-titleSession"
+    }
+  },
+  "list-context.image-list#Photos-Sessions": {
+    "children": ["slider-layout#photos-images"],
+    "props": {
+      "preload": true,
+      "height": 444,
+      "width": 366,
+      "images": [
+        {
+          "loading": "eager",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/testPhotosCard.png",
+          "description": "something something"
+        }
+      ]
+    }
+  },
+  "slider-layout#photos-images": {
+    "props": {
+      "showNavigationArrows": "mobileOnly",
+      "showPaginationDots": "never",
+      "itemsPerPage": {
+        "desktop": 10,
+        "tablet": 5,
+        "phone": 4
+      },
+      "infinite": true,
+      "blockClass": "photos-images"
+    }
+  },
+  "list-context.image-list#Photos-Sessions-images": {
+    "children": ["slider-layout#photosCard-images"],
+    "props": {
+      "preload": true,
+      "height": 39,
+      "width": 39,
+      "images": [
+        {
+          "loading": "eager",
+          "image": "/arquivos/ant-design_tik-tok-filled.png",
+          "description": "something something"
+        },
+        {
+          "loading": "eager",
+          "image": "/arquivos/line-md_instagram.png",
+          "description": "something something"
+        },
+        {
+          "loading": "lazy",
+          "image": "/arquivos/ic_sharp-facebook.png",
+          "description": "something something"
+        }
+      ]
+    }
+  },
+  "slider-layout#photosCard-images": {
+    "props": {
+      "itemsPerPage": {
+        "desktop": 3,
+        "tablet": 3,
+        "phone": 1
+      },
+      "infinite": true,
+      "showNavigationArrows": "never",
+      "showPaginationDots": "never",
+      "blockClass": "photosCard-images",
+      "centerMode": {
+        "desktop": "disabled",
+        "tablet": "to-the-left",
+        "phone": "to-the-left"
+      }
+    }
+  }
+}

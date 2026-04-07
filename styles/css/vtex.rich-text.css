@@ -1,0 +1,17 @@
+.container--slider-titleSession,
+.container--home-moments-title{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.paragraph--slider-titleSession,
+.heading--home-moments-title{
+    font-family: Playfair;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: underline;
+}

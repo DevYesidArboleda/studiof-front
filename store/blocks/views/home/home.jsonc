@@ -1,0 +1,48 @@
+{
+  "store.home": { 
+    "blocks": [
+      "rich-text",
+      "modal-trigger#example",
+      "modal-trigger#event"
+    ]
+  },
+  "rich-text": { 
+    "props": { 
+      "text": "VTEX Store Framework test",
+      "textAlignment": "CENTER",
+      "textPosition": "CENTER",
+      "font": "t-heading-1"
+    }
+  }, 
+  "modal-trigger#example": {
+    "children": ["rich-text#example", "modal-layout#example"]
+  },
+  "modal-trigger#event": {
+    "children": ["modal-layout#event"],
+    "props":{
+      "trigger": "event",
+      "customPixelEventName": "pageView"
+    }
+  },
+  "rich-text#example": {
+    "props": {
+      "text": "Click me"
+    }
+  },
+  "modal-layout#example": {
+    "children": ["rich-text#modal-content"]
+  },
+  "rich-text#modal-content": {
+    "props": {
+      "text": "Hello"
+    }
+  },
+  "modal-layout#event": {
+    "children": ["rich-text#modal-content-event"]
+  },
+  "rich-text#modal-content-event": {
+    "props": {
+      "text": "Eventos en vtex"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{    
+
+    "flex-layout.row#redesContainer": {
+      "children": [
+        "flex-layout.col#redesContainer"
+      ],
+      "props": {
+        "blockClass": ["redesContainer"],
+        "fullwidth": false,
+        "preventHorizontalStretch": false,
+        "preventVerticalStretch": true,
+        "preserveLayoutOnMobile": true,
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
+        "paddingTop": 0,
+        "paddingBottom": 0
+      }
+    },
+
+    "flex-layout.col#redesContainer": {
+      "children": [
+        "rich-text#redes-menu-titulo",
+        "flex-layout.row#mainContainer"
+      ],
+      "props": {
+        "blockClass": ["colredesContainer"],
+        "fullwidth": false,
+        "preventHorizontalStretch": false,
+        "preventVerticalStretch": true,
+        "preserveLayoutOnMobile": true,
+        "horizontalAlign": "left",
+        "verticalAlign": "middle",
+        "paddingTop": 0,
+        "paddingBottom": 0
+      }
+    },
+    "flex-layout.row#mainContainer": {
+      "children": [
+        "image#rfc-img",
+        "image#x-img",
+        "image#insta-img",
+        "image#youtube-img"
+
+      ],
+      "props": {
+        "blockClass": ["redesContainerMain"],
+        "fullwidth": false,
+        "preventHorizontalStretch": false,
+        "preventVerticalStretch": true,
+        "preserveLayoutOnMobile": true,
+        "horizontalAlign": "center",
+        "verticalAlign": "middle",
+        "paddingTop": 0,
+        "paddingBottom": 0
+      }
+    },
+
+    "rich-text#redes-menu-titulo": {
+        "props": {
+            "text": "SÍGUENOS",
+            "blockClass": "contactos-menu-titulo",
+            "textAlignment": "LEFT",
+            "textPosition": "LEFT"
+        }
+    },
+    "image#rfc-img": {
+        "props": {
+             "src": "",
+             "alt": "facebook",
+             "height": "24px",
+             "blockClass": "pbx-img",
+             "link": {
+                  "url": "tel:+5730000000---",
+                  "openNewTab": true,
+                  "title": "Llámanos"
+             }
+        }
+   },
+   "image#x-img": {
+       "props": {
+            "src": "",
+            "alt": "twitter",
+            "height": "24px",
+            "blockClass": "phone-img",
+            "link": {
+                 "url": "tel:+5730000000---",
+                 "openNewTab": true,
+                 "title": "Llámanos"
+            }
+       }
+    },
+    "image#insta-img": {
+        "props": {
+             "src": "",
+             "alt": "instagram",
+             "height": "24px",
+             "blockClass": "phone-img",
+             "link": {
+                  "url": "tel:+5730000000---",
+                  "openNewTab": true,
+                  "title": "Llámanos"
+             }
+        }
+     },
+     "image#youtube-img": {
+         "props": {
+              "src": "",
+              "alt": "youtube",
+              "height": "24px",
+              "blockClass": "phone-img",
+              "link": {
+                   "url": "tel:+5730000000---",
+                   "openNewTab": true,
+                   "title": "Llámanos"
+              }
+         }
+      }
+}
